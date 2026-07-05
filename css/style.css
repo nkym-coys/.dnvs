@@ -1,0 +1,485 @@
+/* =========================
+   全体設定
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#fff;
+    color:#111;
+
+    padding-top:80px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+/* =========================
+   Header
+========================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 60px;
+
+    background-color: #111;
+    color: white;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+}
+
+nav a {
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #bdbdbd;
+}
+
+/* =========================
+   Hero
+========================= */
+
+.hero{
+
+    height:700px;
+
+    background-image:url("../images/hero.jpg");
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    animation: fadeIn 1.5s ease;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 80px;
+    text-align: center;
+    line-height: 1.1;
+}
+
+/* =========================
+   About
+========================= */
+
+#about{
+    padding:100px 80px;
+    background:#000;
+    color:white;
+}
+
+#about h2{
+    text-align:center;
+    font-size:60px;
+    margin-bottom:70px;
+}
+
+.about-content{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+}
+
+.profile{
+    text-align:center;
+}
+
+.profile img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid white;
+}
+
+.profile h3{
+    margin-top:20px;
+    font-size:42px;
+}
+
+.about-text{
+    max-width:725px;
+}
+
+.about-text p{
+    margin-bottom:30px;
+    font-size:22px;
+    line-height:1.8;
+}
+
+/* =========================
+   Works
+========================= */
+
+#works{
+    padding:100px 80px;
+    background:#111;
+    color:white;
+    text-align:center;
+}
+
+#works h2{
+    font-size:60px;
+    margin-bottom:60px;
+}
+
+.works-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    max-width:1000px;
+
+    margin:0 auto 60px;
+
+}
+
+.works-grid img{
+
+    width:100%;
+
+    border-radius:0%;
+
+    transition:0.3s;
+
+}
+
+.works-grid img{
+
+    transition:.4s;
+
+}
+
+.works-grid img:hover{
+
+    transform:scale(1.05);
+
+    filter:brightness(70%);
+
+}
+
+.view-all{
+
+    display:inline-block;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    border:2px solid white;
+
+    padding:15px 30px;
+
+    transition:0.3s;
+
+}
+
+.view-all:hover{
+
+    background:white;
+
+    color:black;
+
+}
+
+/* =========================
+   Contact
+========================= */
+
+#contact{
+    padding:100px 80px;
+    background:#000;
+    color:white;
+    text-align:center;
+}
+
+#contact h2{
+    font-size:60px;
+    margin-bottom:50px;
+}
+
+.instagram-icon{
+    width:70px;
+    margin:0 auto 20px;
+    transition:.3s;
+}
+
+.instagram-icon:hover{
+    transform:scale(1.1);
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer{
+
+    background:#111;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+/* =========================
+   All Works
+========================= */
+
+#all-works{
+
+    padding:100px 80px;
+
+    background:#111;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+#all-works h1{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+
+}
+
+.works-subtitle{
+
+    font-size:18px;
+
+    color:#cfcfcf;
+
+    margin-bottom:60px;
+
+}
+
+.all-works-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:40px;
+
+    max-width:1200px;
+
+    margin:0 auto;
+
+}
+
+.all-works-grid img{
+
+    width:100%;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.all-works-grid img{
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.all-works-grid img:hover{
+
+    transform:scale(1.05);
+
+    filter:brightness(70%);
+
+}
+
+/* =========================
+   Lightbox
+========================= */
+
+#lightbox{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.9);
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+#lightbox img{
+
+    width: auto;
+    height: auto;
+
+    max-width: 90vw;
+    max-height: 90vh;
+
+    object-fit: contain;
+
+}
+
+#close{
+
+    position:absolute;
+
+    top:30px;
+    right:50px;
+
+    font-size:50px;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.hero {
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+@media screen and (max-width: 768px) {
+
+  /* ヘッダー */
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 0;
+  }
+
+  /* ロゴ */
+  .logo {
+    font-size: 20px;
+  }
+
+  /* HERO */
+  .hero {
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* ABOUT */
+  .about-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .profile img {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  /* WORKS グリッド */
+  .works-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  /* セクション余白 */
+  section {
+    padding: 40px 20px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}
+
+.hero {
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
